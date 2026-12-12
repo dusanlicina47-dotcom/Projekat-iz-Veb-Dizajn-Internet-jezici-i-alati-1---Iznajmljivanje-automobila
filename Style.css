@@ -1,0 +1,268 @@
+body{
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+}
+.bodyi{
+    background-image: url(Slike/pozadine/PocetnaP.jpg);
+}
+.bodya{
+    background-image: url(Slike/pozadine/AnrP.jpg);
+}
+.bodyc{
+    background-image: url(Slike/pozadine/CenovnikP.jpg);
+}
+.bodyg{
+    background-image: url(Slike/pozadine/GalerijaP.jpg);
+}
+.bodyiz{
+    background-image: url(Slike/pozadine/IzdavanjeP.jpg);
+}
+.bodyiz h3{
+    color: white;
+    background-color:black ;
+    border: 2px solid white;
+    border-radius: 5px;
+    width: max-content;
+    margin-left:50px ;
+    padding: 5px;
+    position: relative;
+    bottom: 25px;
+}
+.bodyiz ul{
+    position: relative;
+    bottom: 30px;
+}
+h1{
+    background-color: black;
+    color: white;
+    width: max-content;
+    border: 3px solid white;
+    border-radius: 5px;
+    padding: 5px;
+}
+nav{
+    display: block;
+    justify-content: center;
+    text-align: center;
+    
+}
+
+nav a{
+    color: black;
+    background-color: white;
+    text-align: center;
+    border: 3px solid black;
+    width: 200px;
+    text-decoration: none;
+    margin: 20px;
+    border-radius: 5px;
+    float:center ;
+    padding: 5px;
+    transition: background-color 0.3s ease;
+}
+
+nav a:hover {
+    background-color: grey;
+}
+footer p{
+    background-color: white;
+    color: black;
+    margin: 10px;
+    padding: 5px;
+    border: 1px solid black;
+    border-radius: 5px;
+    width: max-content;
+    margin-top: auto;
+    
+}
+.pocetna{
+    text-align: center;
+    justify-items: center;
+}
+.pocetna h2{
+    color: white;
+    background-color: black;
+    border: 2px solid white;
+    border-radius: 5px;
+    width: max-content;
+    padding: 5px;
+}
+.pocetna p{
+    color: white;
+    background-color: black;
+    border: 1px solid white;
+    border-radius: 5px;
+    width: max-content;
+    padding: 5px;
+}
+.pocetna img{
+    height:200px;
+    width: max-content;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+.Galerija{
+    text-align: center;
+    justify-items: center;
+}
+.Galerija h2{
+    color: white;
+    background-color: black;
+    border: 2px solid white;
+    border-radius: 5px;
+    width: max-content;
+    padding: 5px;
+}
+.Galerija h3{
+    color: white;
+    background-color: black;
+    border: 2px solid white;
+    border-radius: 5px;
+    width: max-content;
+    padding: 5px;
+}
+.Galerija img{
+    height:200px;
+    width: 350px;
+    border: 1px solid black;
+    border-radius: 5px;
+    justify-items: center;
+
+}
+.ANR{
+    text-align: center;
+    justify-items: center;
+    
+}
+.ANR h2{
+    color: white;
+    background-color: black;
+    border: 2px solid white;
+    border-radius: 5px;
+    width: max-content;
+    padding: 5px;
+}
+.ANR h3{
+    color: white;
+    background-color: black;
+    border: 2px solid white;
+    border-radius: 5px;
+    width: max-content;
+    padding: 5px;
+    animation:animacija 0.5s;
+    position: relative;
+    animation-timing-function: linear;
+}
+.ANR p{
+    color: white;
+    background-color: black;
+    border: 2px solid white;
+    border-radius: 5px;
+    width: 250px;
+    font-size:20px;
+    text-align: center;
+    padding: 5px;
+}
+.ANR img{
+    height:350px;
+    width: 600px;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+.Cenovnik{
+    text-align: center;
+    justify-items: center;
+}
+.Cenovnik h2{
+    color: white;
+    background-color: black;
+    border: 2px solid white;
+    border-radius: 5px;
+    width: max-content;
+    padding: 5px;
+}
+.Cenovnik table{
+    border: 3px solid black;
+    border-radius: 5px;
+    background-color:lightgray;
+    color: black;
+    padding: 5px;
+}
+.Cenovnik table th{
+    font-weight: bolder;
+    font-size: large;
+    padding: 5px;
+}
+.iznajmi{
+    text-align: center;
+    justify-items: center;
+}
+.iznajmi h2{
+    color: white;
+    background-color: black;
+    border: 2px solid white;
+    border-radius: 5px;
+    width: max-content;
+    padding: 5px;
+}
+.iznajmi label{
+    color: white;
+    background-color:black ;
+    border: 2px solid white;
+    border-radius: 5px;
+    width: max-content;
+    padding: 5px;
+}
+.iznajmi #dugme{
+    background-color: black;
+    color: orangered;
+    width: 100px;
+    height: 25px;
+    border: 3px solid orangered;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+.iznajmi #dugme:hover{
+    background-color: orangered;
+    color: black;
+    width: 120px;
+    height: 25px;
+    border: 3px solid black;
+    
+}
+
+@media screen and (max-width: 600px) {
+  nav a {
+    float: none;
+    display: block;
+    width: 100%;
+    height: 30px;
+    font-size: 20px;
+  }
+.Galerija h2{
+    width: min-content;
+
+}
+.Galerija h3{
+    width: min-content;
+}
+.Galerija img{
+    height:min-content;
+    width: min-content;
+}
+.pocetna h2{
+    width: min-content;
+}
+.pocetna p{
+    width: min-content;
+}
+.pocetna img{
+    width: min-content;
+}
+}
+@keyframes animacija {
+    from{left:-300px}
+    to{left:0px}
+}
+#Animacija{animation-timing-function: linear;}
